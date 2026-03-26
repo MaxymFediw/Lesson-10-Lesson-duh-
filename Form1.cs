@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace Lesson_10_Lesson__duh_
 {
-    public partial class Form1 : Form
+    public partial class FormAddResources : Form
     {
-        public Form1()
+        public FormAddResources()
         {
             InitializeComponent();
+        }
+
+        private void imgMario_Click(object sender, EventArgs e)
+        {
+            imgMario.Image = Properties.Resources.unnamed__1_;
         }
     }
 }
